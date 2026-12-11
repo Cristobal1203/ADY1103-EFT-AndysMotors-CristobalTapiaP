@@ -1,7 +1,7 @@
 # Andys Motors · Plan de mejora de observabilidad tras el incidente INC-2026-1114
 
-**Evaluación Final Transversal · ADY1103 Monitoreo y Observabilidad · DuocUC San Joaquín**
-**Autor:** Cristóbal Tapia · **Rol:** Ingeniero de Observabilidad e Infraestructura · **Fecha:** diciembre 2026
+**Evaluación Final Transversal · ADY1103 Monitoreo y Observabilidad**
+**Autor:** Cristóbal Tapia · **Fecha:** diciembre 2026
 
 ---
 
